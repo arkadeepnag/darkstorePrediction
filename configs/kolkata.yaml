@@ -1,0 +1,19 @@
+city_name: "Kolkata, India"
+h3_resolution: 8
+
+num_stores: 20
+sla_minutes: 30
+
+# candidate points come from high-demand cells
+top_candidate_cells: 300
+
+# speed assumptions (km/h) for travel time
+speed_kmph:
+  motorway: 35
+  trunk: 30
+  primary: 25
+  secondary: 22
+  tertiary: 20
+  residential: 16
+  service: 14
+  default: 18
